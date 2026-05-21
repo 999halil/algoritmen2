@@ -1,0 +1,78 @@
+========================================
+RUN START
+========================================
+Timestamp: 20260521_101143
+Preset: savings
+Construction: savings
+Seed mode: hard
+Pick data file: pick_data.csv
+Distance matrix file: dist_matrix.csv
+Submission file: submission_greedy_plus_20260521_101143_savings_savings_hard_5.csv
+
+Parameters:
+  nmax = 20
+  maxCandidates = 180
+  hardFallbackCandidates = 35
+  savingsWindow = 220
+  localRounds = 2
+  routeNeighborWindow = 5
+  pairRebuildRounds = 1
+  wDelta = 1.000000
+  wSpan = 0.020000
+  wCenter = 0.006000
+  wShared = 70.000000
+  wJaccard = 700.000000
+  wSaving = 0.120000
+  wHard = 0.006000
+
+  Local improvement round 1 done
+  Local improvement round 2 done
+Wave W000001 | orders=1041 | routes=54 | score=513379.30750 | time=0.790s
+  Local improvement round 1 done
+  Local improvement round 2 done
+Wave W000002 | orders=1076 | routes=55 | score=708173.20680 | time=1.069s
+  Local improvement round 1 done
+  Local improvement round 2 done
+Wave W000003 | orders=1219 | routes=62 | score=527618.45466 | time=0.719s
+  Local improvement round 1 done
+  Local improvement round 2 done
+Wave W000004 | orders=800 | routes=41 | score=472475.79097 | time=0.657s
+  Local improvement round 1 done
+  Local improvement round 2 done
+Wave W000005 | orders=909 | routes=48 | score=449327.46482 | time=0.674s
+  Local improvement round 1 done
+  Local improvement round 2 done
+Wave W000006 | orders=1076 | routes=55 | score=634128.33144 | time=0.940s
+  Local improvement round 1 done
+  Local improvement round 2 done
+Wave W000007 | orders=974 | routes=51 | score=697189.41739 | time=1.045s
+  Local improvement round 1 done
+  Local improvement round 2 done
+Wave W000008 | orders=945 | routes=49 | score=365929.99397 | time=0.599s
+  Local improvement round 1 done
+  Local improvement round 2 done
+Wave W000009 | orders=1148 | routes=63 | score=219101.76841 | time=0.427s
+  Local improvement round 1 done
+  Local improvement round 2 done
+Wave W000010 | orders=858 | routes=44 | score=715440.70300 | time=0.903s
+  Local improvement round 1 done
+  Local improvement round 2 done (no improvement)
+Wave W000011 | orders=50 | routes=3 | score=26459.89420 | time=0.004s
+  Local improvement round 1 done
+  Local improvement round 2 done
+Wave W000012 | orders=150 | routes=8 | score=88174.12858 | time=0.055s
+
+========================================
+RESULTS
+========================================
+LOCAL_SCORE_GREEDY_PLUS: 5417398.46174
+Routes: 533
+Orders geschreven: 10246
+Runtime_seconds: 7.899394
+Kaggle submission written: submission_greedy_plus_20260521_101143_savings_savings_hard_5.csv
+Submission rows: 10246
+Run log file: runs/greedy_plus_20260521_101143_savings_savings_hard_5.log
+Summary CSV: run_results_greedy.csv
+========================================
+RUN END
+========================================

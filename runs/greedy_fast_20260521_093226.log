@@ -1,0 +1,40 @@
+========================================
+RUN START
+========================================
+Timestamp: 20260521_093226
+Algorithm: FAST_COMPACT_GREEDY
+Pick data file: pick_data.csv
+Distance matrix file: dist_matrix.csv
+Output submission file: submission_fast_compact_greedy.csv
+
+Parameters:
+  NMAX = 20
+  CANDIDATE_WINDOW = 120
+  HARD_FALLBACK_CANDIDATES = 30
+  LOCAL_SWAP_ROUNDS = 2
+  ROUTE_NEIGHBOR_WINDOW = 3
+  W_DELTA = 1.000000
+  W_SPAN_INC = 0.030000
+  W_CENTER_DIST = 0.020000
+  W_OVERLAP = 0.040000
+
+Reading distance matrix...
+Reading pick data...
+Computing features...
+Building fast compact greedy solution...
+Validating...
+
+========================================
+RESULTS
+========================================
+LOCAL_SCORE_FAST_COMPACT_GREEDY: 5491202.58202
+Routes: 517
+Orders: 10246
+Runtime_seconds: 2.826969
+Submission file: submission_fast_compact_greedy.csv
+Run log file: runs/greedy_fast_20260521_093226.log
+Summary CSV: run_results_greedy.csv
+
+========================================
+RUN END
+========================================

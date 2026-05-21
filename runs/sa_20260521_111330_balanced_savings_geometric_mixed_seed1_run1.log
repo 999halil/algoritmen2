@@ -1,0 +1,43 @@
+========================================
+SA RUN START
+========================================
+Timestamp: 20260521_111330
+Tag: balanced_savings_geometric_mixed_seed1_run1
+Preset: balanced
+Start method: savings
+Input submission: none
+Cooling: geometric
+Neighbourhood: mixed
+Seed: 1
+Pick data file: pick_data.csv
+Distance matrix file: dist_matrix.csv
+Submission file: submission_sa_20260521_111330_balanced_savings_geometric_mixed_seed1_run1.csv
+
+Parameters:
+  nmax = 20
+  iterationsPerOrder = 60
+  minIterationsPerWave = 2500
+  startAcceptProbability = 0.700000
+  finalTempRatio = 0.001000
+  greedyCandidates = 220
+  savingsWindow = 220
+  pairSample = 10
+  splitTrials = 6
+
+Building start solution per wave...
+Start W000001 | orders=1041 | routes=53 | score=592579.94549
+Start W000002 | orders=1076 | routes=56 | score=811383.62356
+Start W000003 | orders=1219 | routes=63 | score=601328.71003
+Start W000004 | orders=800 | routes=41 | score=528784.61646
+Start W000005 | orders=909 | routes=48 | score=524588.82345
+Start W000006 | orders=1076 | routes=55 | score=731968.16861
+Start W000007 | orders=974 | routes=49 | score=789053.26468
+Start W000008 | orders=945 | routes=49 | score=412197.09125
+Start W000009 | orders=1148 | routes=63 | score=227237.57262
+Start W000010 | orders=858 | routes=44 | score=809690.59696
+Start W000011 | orders=50 | routes=3 | score=28051.85590
+Start W000012 | orders=150 | routes=8 | score=95763.55684
+
+Running SA per wave...
+SA W000001 | start=592579.94549 | best=591805.77798 | improvement=774.16751 | routes 53 -> 53 | accepted=33607/62460 | time=16.437s
+SA W000002 | start=811383.62356 | best=802708.20892 | improvement=8675.41464 | routes 56 -> 54 | accepted=35627/64560 | time=23.006s

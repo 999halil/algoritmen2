@@ -1,0 +1,3 @@
+wave,orders,routes_before,routes_after,start_score,best_score,improvement,runtime_seconds,iterations,proposed,accepted,improving_accepted,acceptance_rate
+W000001,1041,53,53,592579.94549,591805.77798,774.16751,16.437149,62460,62460,33607,9318,0.538056
+W000002,1076,56,54,811383.62356,802708.20892,8675.41464,23.005772,64560,64560,35627,10517,0.551843

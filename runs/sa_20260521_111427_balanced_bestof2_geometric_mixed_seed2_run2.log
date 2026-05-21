@@ -1,0 +1,71 @@
+========================================
+SA RUN START
+========================================
+Timestamp: 20260521_111427
+Tag: balanced_bestof2_geometric_mixed_seed2_run2
+Preset: balanced
+Start method: bestof2
+Input submission: none
+Cooling: geometric
+Neighbourhood: mixed
+Seed: 2
+Pick data file: pick_data.csv
+Distance matrix file: dist_matrix.csv
+Submission file: submission_sa_20260521_111427_balanced_bestof2_geometric_mixed_seed2_run2.csv
+
+Parameters:
+  nmax = 20
+  iterationsPerOrder = 60
+  minIterationsPerWave = 2500
+  startAcceptProbability = 0.700000
+  finalTempRatio = 0.001000
+  greedyCandidates = 220
+  savingsWindow = 220
+  pairSample = 10
+  splitTrials = 6
+
+Building start solution per wave...
+Start W000001 | orders=1041 | routes=53 | score=552941.13512
+Start W000002 | orders=1076 | routes=54 | score=753361.11886
+Start W000003 | orders=1219 | routes=61 | score=566960.55529
+Start W000004 | orders=800 | routes=40 | score=494546.27096
+Start W000005 | orders=909 | routes=46 | score=484842.46983
+Start W000006 | orders=1076 | routes=54 | score=691347.00588
+Start W000007 | orders=974 | routes=49 | score=730798.59630
+Start W000008 | orders=945 | routes=48 | score=398088.88002
+Start W000009 | orders=1148 | routes=63 | score=227237.57262
+Start W000010 | orders=858 | routes=43 | score=730681.28779
+Start W000011 | orders=50 | routes=3 | score=28051.85590
+Start W000012 | orders=150 | routes=8 | score=95763.55684
+
+Running SA per wave...
+SA W000001 | start=552941.13512 | best=552941.13512 | improvement=0.00000 | routes 53 -> 53 | accepted=37022/62460 | time=17.270s
+SA W000002 | start=753361.11886 | best=753361.11886 | improvement=0.00000 | routes 54 -> 54 | accepted=36559/64560 | time=23.512s
+SA W000003 | start=566960.55529 | best=566960.55529 | improvement=0.00000 | routes 61 -> 61 | accepted=40846/73140 | time=17.877s
+SA W000004 | start=494546.27096 | best=494546.27096 | improvement=0.00000 | routes 40 -> 40 | accepted=26778/48000 | time=15.178s
+SA W000005 | start=484842.46983 | best=478249.47307 | improvement=6592.99676 | routes 46 -> 46 | accepted=31102/54540 | time=16.005s
+SA W000006 | start=691347.00588 | best=690891.51657 | improvement=455.48931 | routes 54 -> 54 | accepted=37919/64560 | time=21.799s
+SA W000007 | start=730798.59630 | best=730765.03271 | improvement=33.56359 | routes 49 -> 49 | accepted=32688/58440 | time=22.980s
+SA W000008 | start=398088.88002 | best=398088.88002 | improvement=0.00000 | routes 48 -> 48 | accepted=32133/56700 | time=12.077s
+SA W000009 | start=227237.57262 | best=227237.57262 | improvement=0.00000 | routes 63 -> 63 | accepted=36778/68880 | time=9.105s
+SA W000010 | start=730681.28779 | best=730681.28779 | improvement=0.00000 | routes 43 -> 43 | accepted=30983/51480 | time=19.532s
+SA W000011 | start=28051.85590 | best=27011.88330 | improvement=1039.97260 | routes 3 -> 3 | accepted=1716/3000 | time=0.437s
+SA W000012 | start=95763.55684 | best=95763.55684 | improvement=0.00000 | routes 8 -> 8 | accepted=5177/9000 | time=2.017s
+
+========================================
+RESULTS
+========================================
+INITIAL_SCORE: 5754620.30541
+LOCAL_SCORE_SA: 5746498.28315
+IMPROVEMENT: 8122.02226
+Runtime_seconds: 178.548847
+Routes: 522
+Orders geschreven: 10246
+Kaggle submission written: submission_sa_20260521_111427_balanced_bestof2_geometric_mixed_seed2_run2.csv
+Convergence CSV: runs/sa_20260521_111427_balanced_bestof2_geometric_mixed_seed2_run2_convergence.csv
+Wave stats CSV: runs/sa_20260521_111427_balanced_bestof2_geometric_mixed_seed2_run2_wave_stats.csv
+Run log file: runs/sa_20260521_111427_balanced_bestof2_geometric_mixed_seed2_run2.log
+Summary CSV: run_results_sa.csv
+========================================
+SA RUN END
+========================================

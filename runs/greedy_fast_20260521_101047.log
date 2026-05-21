@@ -1,0 +1,59 @@
+========================================
+RUN START
+========================================
+Timestamp: 20260521_101047
+Algorithm: FAST_GREEDY_CORRECT_SCORE
+Pick data file: pick_data.csv
+Distance matrix file: dist_matrix.csv
+Submission file: submission_greedy_fast_20260521_101047.csv
+
+Parameters:
+  NMAX = 20
+  MAX_CANDIDATES = 120
+  LOCAL_SWAP_ROUNDS = 1
+  ROUTE_NEIGHBOR_WINDOW = 3
+
+Reading distance matrix...
+Reading pick data...
+
+Building solution per wave...
+  Local swap round 1 done
+Wave W000001 | orders=1041 | routes=53 | score=700288.53843 | time=0.977s
+  Local swap round 1 done
+Wave W000002 | orders=1076 | routes=54 | score=956750.89267 | time=1.595s
+  Local swap round 1 done
+Wave W000003 | orders=1219 | routes=61 | score=709785.89485 | time=0.978s
+  Local swap round 1 done
+Wave W000004 | orders=800 | routes=40 | score=621290.02636 | time=0.970s
+  Local swap round 1 done
+Wave W000005 | orders=909 | routes=46 | score=649472.99516 | time=0.789s
+  Local swap round 1 done
+Wave W000006 | orders=1076 | routes=54 | score=858628.86073 | time=1.217s
+  Local swap round 1 done
+Wave W000007 | orders=974 | routes=49 | score=906306.59896 | time=1.344s
+  Local swap round 1 done
+Wave W000008 | orders=945 | routes=48 | score=483708.96801 | time=0.482s
+  Local swap round 1 done
+Wave W000009 | orders=1148 | routes=58 | score=240876.50960 | time=0.206s
+  Local swap round 1 done
+Wave W000010 | orders=858 | routes=43 | score=840362.59514 | time=1.009s
+  Local swap round 1 done (no improvement)
+Wave W000011 | orders=50 | routes=3 | score=32044.38880 | time=0.003s
+  Local swap round 1 done
+Wave W000012 | orders=150 | routes=8 | score=106948.45306 | time=0.045s
+
+========================================
+RESULTS
+========================================
+LOCAL_SCORE_FAST_GREEDY: 7106464.72177
+Routes: 517
+Orders geschreven: 10246
+Runtime_seconds: 9.819197
+Kaggle submission written: submission_greedy_fast_20260521_101047.csv
+Submission rows: 10246
+Run log file: runs/greedy_fast_20260521_101047.log
+Summary CSV: run_results_greedy.csv
+
+========================================
+RUN END
+========================================
